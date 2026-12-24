@@ -11,6 +11,6 @@
 
 **Status:** Pre-alpha 0.0.1. The ESP32-C3 works end to end. It's early days, and feedback and contributions are welcome.
 
-**Links:** [slabvolt.com](https://slabvolt.com) · [Simulator source](https://github.com/sjnorval/Ohmforge) · [Website source](https://github.com/slabvolt/slabvolt.com) · [@j4mj4r on X](https://x.com/j4mj4r)
+**Links:** [slabvolt.com](https://slabvolt.com) · [Simulator source](https://github.com/slabvolt/slabvolt) · [Website source](https://github.com/slabvolt/slabvolt.com) · [@j4mj4r on X](https://x.com/j4mj4r)
 
 Licensed AGPL-3.0-or-later. Built by Stefan Norval in South Africa.
